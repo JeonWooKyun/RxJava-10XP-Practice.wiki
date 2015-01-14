@@ -7,4 +7,4 @@ Welcome to the RxJava-10XP-Practice wiki!
 # Tools
 - Gradle Integration for Eclipse (4.4) 3.6.3 RELEASE (Eclipse Marketplace)
 - Minimalist Gradle Editor 0.17 (Eclipse Marketplace)
-- EGit (http://download.eclipse.org/egit/updates -> Install "Eclipse Git Team Provider")
+- EGit (http://download.eclipse.org/egit/updates -> Check "Eclipse Git Team Provider")
